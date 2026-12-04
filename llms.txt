@@ -1,0 +1,9 @@
+# /HAADI EVENTS rawalpindi/
+
+Canonical Origin: https://haseeb-demo.github.io/haadi-events-rawalpindi
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/haadi-events-rawalpindi/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/haadi-events-rawalpindi/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/haadi-events-rawalpindi/robots.txt): Crawler rules and permissions.
